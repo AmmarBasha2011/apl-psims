@@ -1,20 +1,20 @@
 {
-  "name": "psims",
-  "package": "psims",
-  "version": "1.0.0",
-  "title": "مكتبة psims — مكتبة psims للغة APL للغة APL",
-  "description": "مكتبة psims للغة APL. كلمات عربية للغة APL تلف حزمة psims.",
-  "entry": "psims_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "psims"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "psims"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-psims"
+ "name": "psims",
+ "package": "psims",
+ "version": "1.0.0",
+ "title": "مكتبة psims للغة APL",
+ "description": "مكتبة psims للغة APL. كلمات عربية للغة APL تلف حزمة psims.",
+ "entry": "psims_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "psims"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "psims"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-psims"
 }
