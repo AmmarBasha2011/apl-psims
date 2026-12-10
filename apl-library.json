@@ -3,7 +3,7 @@
  "package": "psims",
  "version": "1.0.0",
  "title": "مكتبة psims للغة APL",
- "description": "مكتبة psims للغة APL. كلمات عربية للغة APL تلف حزمة psims.",
+ "description": "كتابة ملفات قياس الطيف الكتلي بأسماء عربية: المفردات والمعايير والضغط.",
  "entry": "psims_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
